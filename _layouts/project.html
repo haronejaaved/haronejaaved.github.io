@@ -1,0 +1,4 @@
+---
+layout: default
+---
+<article class="wrap project-page"><a href="{{ '/' | relative_url }}#projects">← All projects</a><h1>{{ page.title }}</h1><div class="tags">{% for tag in page.tags %}<span>{{ tag }}</span>{% endfor %}</div><p class="date">Portfolio updated: {{ page.date | date: '%d %B %Y' }}</p>{{ content }}</article>

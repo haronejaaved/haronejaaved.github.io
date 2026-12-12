@@ -1,0 +1,46 @@
+title: Harone Jaaved
+subtitle: Data Analytics & Data Science Portfolio
+headline: Fraud Analytics | Senior Data Analyst | Technical Business Analyst
+description: 9+ years of professional experience across banking, insurance, fraud
+  analytics and technology delivery in Australia and Canada.
+location: Melbourne, Australia
+url: https://haronejaaved.github.io
+baseurl: ''
+linkedin: https://www.linkedin.com/in/harone-jaaved/
+github: https://github.com/haronejaaved
+avatar: /img/avatar.jpg
+markdown: kramdown
+permalink: /projects/:title/
+timezone: Australia/Melbourne
+exclude:
+- README.md
+- Gemfile
+- Gemfile.lock
+- preview.html
+defaults:
+- scope:
+    path: ''
+    type: posts
+  values:
+    layout: project
+seek: https://au.seek.com/profiles/harone-jaaved-1ry7cwkzy3
+certification_order:
+- Power BI
+- SAS
+- Tableau
+- SQL
+- Python
+- Data Analytics & Data Science
+certifications:
+- title: Google Data Analytics Professional Certificate
+  issuer: Google · Coursera
+  date: October 2022
+  category: Data Analytics & Data Science
+  icon: google
+  credential: https://www.credly.com/badges/0bd2000d-d2a5-4513-9d50-cd3d9cfc2d2d/linked_in_profile
+- title: IBM Data Science Professional Certificate
+  issuer: IBM · Coursera
+  date: July 2022
+  category: Data Analytics & Data Science
+  icon: ibm
+  credential: https://www.coursera.org/account/accomplishments/specialization/J45WKUUJZ73L
